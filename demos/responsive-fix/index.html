@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive UI Fix Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="intro">
+        <p class="label">Responsive UI Fix</p>
+        <h1>Before and after for a broken mobile menu.</h1>
+        <p>
+          A small debugging demo for clients who need layout, overflow, or burger menu issues fixed without a full rebuild.
+        </p>
+      </section>
+
+      <section class="comparison" aria-label="Before and after comparison">
+        <article class="phone-frame broken">
+          <h2>Before</h2>
+          <div class="bad-header">
+            <strong>Studio</strong>
+            <nav>
+              <a>Services</a>
+              <a>Pricing</a>
+              <a>Contact</a>
+            </nav>
+          </div>
+          <div class="bad-card"></div>
+          <div class="bad-card wide"></div>
+        </article>
+
+        <article class="phone-frame fixed">
+          <h2>After</h2>
+          <div class="good-header">
+            <strong>Studio</strong>
+            <button class="menu-button" aria-expanded="false" aria-controls="fixed-menu">Menu</button>
+          </div>
+          <nav id="fixed-menu" class="fixed-menu" aria-label="Fixed mobile menu">
+            <a>Services</a>
+            <a>Pricing</a>
+            <a>Contact</a>
+          </nav>
+          <div class="good-card"></div>
+          <div class="good-card"></div>
+        </article>
+      </section>
+
+      <section class="notes">
+        <h2>Fix checklist</h2>
+        <ul>
+          <li>Replace overflowing horizontal nav with a real mobile toggle.</li>
+          <li>Constrain content width and remove fixed-width mobile cards.</li>
+          <li>Use accessible `aria-expanded` state on the menu button.</li>
+          <li>Test at narrow phone, tablet, laptop, and desktop widths.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

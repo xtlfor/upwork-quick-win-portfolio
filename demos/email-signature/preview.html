@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Email Signature Preview</title>
+    <style>
+      body {
+        margin: 0;
+        color: #1f2a44;
+        background: #eae7df;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      main {
+        width: min(100% - 32px, 860px);
+        margin: 0 auto;
+        padding: 52px 0;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: clamp(34px, 8vw, 60px);
+        line-height: 1;
+      }
+
+      p {
+        max-width: 640px;
+        color: #667085;
+        line-height: 1.6;
+      }
+
+      .preview-card {
+        margin-top: 28px;
+        padding: 28px;
+        border-radius: 8px;
+        background: #ffffff;
+      }
+
+      pre {
+        overflow: auto;
+        margin-top: 22px;
+        padding: 18px;
+        border-radius: 8px;
+        background: #1f2a44;
+        color: #ffffff;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Email-safe HTML signature.</h1>
+      <p>
+        This demo shows a compact signature built with table-based HTML and inline CSS for better compatibility across Outlook, Gmail, and Apple Mail.
+      </p>
+
+      <section class="preview-card" aria-label="Signature preview">
+        <table cellpadding="0" cellspacing="0" role="presentation" style="width:100%;max-width:520px;border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#1f2a44;">
+          <tr>
+            <td style="width:86px;padding:0 18px 0 0;vertical-align:middle;">
+              <div style="width:68px;height:68px;border-radius:12px;background:#4f7f68;color:#ffffff;text-align:center;line-height:68px;font-size:20px;font-weight:700;">EM</div>
+            </td>
+            <td style="padding:0 0 0 18px;border-left:2px solid #b08d57;vertical-align:middle;">
+              <div style="font-size:20px;font-weight:700;line-height:1.2;color:#1f2a44;">Elena Morris</div>
+              <div style="padding-top:4px;font-size:13px;font-weight:700;color:#b08d57;">Client Success Lead</div>
+              <div style="padding-top:10px;font-size:13px;line-height:1.6;color:#667085;">
+                <a href="tel:+15550149200" style="color:#1f2a44;text-decoration:none;">+1 (555) 014-9200</a><br />
+                <a href="mailto:hello@example.com" style="color:#1f2a44;text-decoration:none;">hello@example.com</a><br />
+                <a href="https://example.com" style="color:#1f2a44;text-decoration:none;">example.com</a>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </section>
+
+      <pre>Deliverables:
+- signature.html
+- inline CSS
+- clickable mailto/tel links
+- short install/edit notes</pre>
+    </main>
+  </body>
+</html>
+

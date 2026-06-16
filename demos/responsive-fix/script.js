@@ -1,0 +1,9 @@
+const button = document.querySelector(".menu-button");
+const menu = document.querySelector("#fixed-menu");
+
+button?.addEventListener("click", () => {
+  const isOpen = button.getAttribute("aria-expanded") === "true";
+  button.setAttribute("aria-expanded", String(!isOpen));
+  menu?.classList.toggle("is-open", !isOpen);
+});
+
